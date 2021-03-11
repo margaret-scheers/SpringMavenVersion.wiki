@@ -1,4 +1,9 @@
 Welcome to the SpringMavenVersion wiki!
 
 This is from Spring Framework Master class.  I started trying to use Gradle and am now using Maven
+
+This lets you set up  beans in xml
 https://github.com/margaret-scheers/SpringMavenVersion/commit/5aea5217ef8b243e95aab11a5fcf1f28e4cdc17c.  use xml wiring
+
+This mixes xml and component scan beans
+https://github.com/margaret-scheers/SpringMavenVersion/commit/24e55b94665c162f0194eb6d766129cf3ed3206b
