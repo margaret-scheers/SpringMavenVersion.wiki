@@ -13,3 +13,8 @@ https://github.com/margaret-scheers/SpringMavenVersion/commit/c9961ee46d6cc5ddf1
 
 Set up a service to be read from an external file
 https://github.com/margaret-scheers/SpringMavenVersion/commit/bc411f3919fc32ef8b3b0cc0f3f8bd048dacd66f
+
+spring unit tests -- see BinarySearchTest
+@runWith(SpringRunner.class)
+@ContextConfiguration(classes = SpringIn5StepsBasicApplication.class)
+
