@@ -7,3 +7,6 @@ https://github.com/margaret-scheers/SpringMavenVersion/commit/5aea5217ef8b243e95
 
 This mixes xml and component scan beans
 https://github.com/margaret-scheers/SpringMavenVersion/commit/24e55b94665c162f0194eb6d766129cf3ed3206b
+
+Changing annotations to other stereotypes in order to categorize beans
+https://github.com/margaret-scheers/SpringMavenVersion/commit/c9961ee46d6cc5ddf1c44db70756582bc339ba2b
