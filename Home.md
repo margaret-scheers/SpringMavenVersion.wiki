@@ -19,4 +19,6 @@ spring unit tests -- see BinarySearchTest
 @ContextConfiguration(classes = SpringIn5StepsBasicApplication.class)
 https://github.com/margaret-scheers/SpringMavenVersion/commit/51047d642c9192d81102c5853f37d1bea1bb7b8a
 
+Can use xml configurations in unit tests as well
+https://github.com/margaret-scheers/SpringMavenVersion/commit/55902b9ae94f8d04c3668ae13c75717f151a950c
 
