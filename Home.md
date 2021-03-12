@@ -16,9 +16,14 @@ https://github.com/margaret-scheers/SpringMavenVersion/commit/bc411f3919fc32ef8b
 
 spring unit tests -- see BinarySearchTest
 @runWith(SpringRunner.class)
+
+unit tests with mockito
+
 @ContextConfiguration(classes = SpringIn5StepsBasicApplication.class)
 https://github.com/margaret-scheers/SpringMavenVersion/commit/51047d642c9192d81102c5853f37d1bea1bb7b8a
 
 Can use xml configurations in unit tests as well
 https://github.com/margaret-scheers/SpringMavenVersion/commit/55902b9ae94f8d04c3668ae13c75717f151a950c
 
+use mockito with unit tests
+https://github.com/margaret-scheers/SpringMavenVersion/commit/e1ce4cb4e85cdd785cf15c19a882ab56c70dd3d1
