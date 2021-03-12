@@ -10,3 +10,5 @@ https://github.com/margaret-scheers/SpringMavenVersion/commit/24e55b94665c162f01
 
 Changing annotations to other stereotypes in order to categorize beans
 https://github.com/margaret-scheers/SpringMavenVersion/commit/c9961ee46d6cc5ddf1c44db70756582bc339ba2b
+
+Set up a service to be read from an external filehttps://github.com/margaret-scheers/SpringMavenVersion/commit/bc411f3919fc32ef8b3b0cc0f3f8bd048dacd66f
