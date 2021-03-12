@@ -17,4 +17,6 @@ https://github.com/margaret-scheers/SpringMavenVersion/commit/bc411f3919fc32ef8b
 spring unit tests -- see BinarySearchTest
 @runWith(SpringRunner.class)
 @ContextConfiguration(classes = SpringIn5StepsBasicApplication.class)
+https://github.com/margaret-scheers/SpringMavenVersion/commit/51047d642c9192d81102c5853f37d1bea1bb7b8a
+
 
